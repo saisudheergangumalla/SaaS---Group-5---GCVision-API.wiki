@@ -31,3 +31,6 @@
 
 ![image](https://user-images.githubusercontent.com/79665183/114832631-8b671f80-9d83-11eb-81ed-9b52dafe418f.png)
 
+* Create it as a Maven Project and choose Cloud Vision as your Cloud Client library
+
+![image](https://user-images.githubusercontent.com/79665183/114833457-750d9380-9d84-11eb-83b5-d60829b68863.png)
