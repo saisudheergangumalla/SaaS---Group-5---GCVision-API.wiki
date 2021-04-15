@@ -3,9 +3,9 @@
 
 # Application running screenshots : 
 
-![image](https://user-images.githubusercontent.com/79665183/114835236-3547ab80-9d86-11eb-8184-7d8648dc5385.png)
+![image](https://user-images.githubusercontent.com/79665183/114904680-f4bf5080-9dcc-11eb-8a9f-b07edbe9c6e8.png)
 
-![image](https://user-images.githubusercontent.com/79665183/114835617-9cfdf680-9d86-11eb-8c76-11a9fc325cd8.png)
+![image](https://user-images.githubusercontent.com/79665183/114904788-115b8880-9dcd-11eb-94b9-d61da42629f7.png)
 
 
 # Explanation and Working : 
