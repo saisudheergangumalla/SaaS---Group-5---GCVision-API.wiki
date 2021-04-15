@@ -34,3 +34,31 @@
 * Create it as a Maven Project and choose Cloud Vision as your Cloud Client library
 
 ![image](https://user-images.githubusercontent.com/79665183/114833457-750d9380-9d84-11eb-83b5-d60829b68863.png)
+Add necessary dependencies in pom.xml file. In this google-cloud-vision - artifact is necessary for detecting labels.
+
+# Code Synopsis 
+
+index.jsp - Allows us to upload an image.
+
+Upload.java - It is a servlet that gets the request. After receiving the request, the image is converted to blobbytes. BLOB allows us to manage the creation and serving of large, immutable blobs to users. After that it is processed in the method getImageLabels() in order to to fetch the image labels by using the Google CV api. The fetched label results are then redirected to the view using labels.jsp
+
+BlobstoreService -
+
+com.google.appengine.api.blobstore BLOB - Binary Large OBject.BLOB is a collection of binary data that is stored as a single entity.
+
+https://cloud.google.com/appengine/docs/standard/java/javadoc/com/google/appengine/api/blobstore/BlobstoreService
+
+Send feedback AnnotateImageRequest - This API requests for performing Google Cloud Vision API tasks over a user-provided image, with user-requested features, and with context information.
+
+https://cloud.google.com/vision/docs/reference/rest/v1/AnnotateImageRequest
+
+
+# Deployment to GCP
+
+![image](https://user-images.githubusercontent.com/79665183/114834051-0da41380-9d85-11eb-9ed2-467d52f27ed9.png)
+
+
+
+
+
+
